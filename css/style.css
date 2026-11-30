@@ -1,0 +1,42 @@
+:root{--bg:#fdf1f4;--rose:#fbdde3;--prune:#7d0a3c;--fuchsia:#e0157d;--ink:#3a1626}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 "Jost",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--prune);line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:2.2rem;margin-bottom:1rem}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--fuchsia);outline-offset:2px}
+header{display:flex;align-items:center;justify-content:space-between;padding:.5rem 5vw;background:var(--rose);position:sticky;top:0;z-index:5}
+header img{height:64px;mix-blend-mode:multiply}
+nav{display:flex;gap:1.5rem;align-items:center}
+nav a:hover{color:var(--fuchsia)}
+.badge{background:var(--prune);color:#fff;border-radius:99px;padding:0 .5rem;font-size:.8rem}
+.btn{display:inline-block;background:var(--prune);color:#fff;border:0;padding:.8rem 1.6rem;border-radius:99px;font:inherit;cursor:pointer}
+.btn:hover{background:var(--fuchsia)}.btn.sec{background:transparent;color:var(--prune);border:1.5px solid var(--prune);padding:.2rem .8rem}
+main{padding:2rem 5vw 4rem;max-width:1200px;margin:auto}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;min-height:70vh}
+.hero p{font-size:1.5rem;margin:1rem 0 2rem;font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--fuchsia)}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.hero-art img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 14px 14px;background:var(--rose)}.hero-art img:first-child{grid-row:span 2;aspect-ratio:3/5}.hero-art img:not(:first-child){aspect-ratio:1;border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.5rem}
+.card{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/5;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card:hover .ph img{transform:scale(1.05)}.th{width:48px;height:60px;object-fit:cover;border-radius:8px;vertical-align:middle}.line>span:first-child{display:flex;gap:.8rem;align-items:center}
+.card .in{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.price{color:var(--fuchsia);font-weight:600}
+.tag{font-size:.8rem;background:var(--rose);color:var(--prune);padding:.1rem .6rem;border-radius:99px;align-self:flex-start}
+select,input{font:inherit;padding:.6rem .8rem;border:1.5px solid #e6b8c6;border-radius:10px;background:#fff;width:100%}
+.filters{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem}.filters label{flex:1;min-width:140px;font-size:.9rem}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
+.panel{background:#fff;border-radius:14px;padding:1.5rem}
+.line{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--rose);align-items:center}
+.total{font-size:1.3rem;font-weight:600;color:var(--prune)}
+form label{display:block;margin:.8rem 0 .2rem;font-size:.9rem}
+.steps{list-style:none;padding:0;margin-bottom:1rem}
+.steps li{padding:1rem 0 1rem 3rem;position:relative;color:#a98a97}
+.steps li::before{content:"";position:absolute;left:.55rem;top:1.2rem;width:1.2rem;height:1.2rem;border-radius:50%;background:#ecd0da}
+.steps li::after{content:"";position:absolute;left:1.05rem;top:2.4rem;bottom:-1.2rem;width:2px;background:#ecd0da}
+.steps li:last-child::after{display:none}
+.steps li.done{color:var(--ink)}.steps li.done::before,.steps li.done::after{background:var(--prune)}
+.steps li.now{font-weight:600;color:var(--fuchsia)}.steps li.now::before{background:var(--fuchsia);box-shadow:0 0 0 6px #fbc1d8}
+footer{background:var(--prune);color:#fbdde3;text-align:center;padding:2rem}
+.empty{text-align:center;padding:3rem 0}.empty a{color:var(--fuchsia)}
+@media(max-width:760px){.hero,.cols{grid-template-columns:1fr}.hero-art{display:none}header img{height:48px}nav{gap:.8rem;font-size:.9rem}}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:in .8s both}@keyframes in{from{opacity:0;transform:translateY(14px)}}}

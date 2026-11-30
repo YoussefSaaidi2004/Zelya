@@ -1,0 +1,2 @@
+Déposez ici vos vraies photos : 1.jpg à 10.jpg (numéro = id du produit dans js/app.js).
+Format conseillé : portrait 4:5 (ex. 800x1000). Sans photo, une illustration s'affiche.
